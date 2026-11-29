@@ -1,19 +1,21 @@
 import { defineSiteConfig } from 'valaxy'
 
 export default defineSiteConfig({
+	theme: 'press'
+})
   // Production address used by the sitemap, RSS, and llms.txt.
   // Replace this placeholder before you publish.
-  url: 'https://example.com/',
+  url: 'https://shimaoblog.github.io',
   lang: 'zh-CN',
   timezone: 'Asia/Shanghai',
-  title: 'My Blog',
+  title: '石猫博客',
   author: {
-    name: 'Your Name',
-    avatar: '/favicon.svg',
-    email: 'you@example.com',
-    link: 'https://example.com/',
+    name: '石猫',
+    avatar: 'https://img.cdn1.vip/i/6a811517810a6_1786844439.jpg',
+    email: 'waterdrinker@foxmail.com',
+    link: 'https://shimaoblog.github.io/',
   },
-  description: 'A blog powered by Valaxy.',
+  description: '嗨！这里是石猫的博客,会在这里分享网络资源，研究网络活化石和分享我的日常生活',
   social: [
     {
       name: 'RSS',

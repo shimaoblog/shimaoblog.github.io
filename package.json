@@ -17,6 +17,7 @@
   },
   "dependencies": {
     "valaxy": "1.6.0",
+    "valaxy-theme-press": "^1.6.0",
     "valaxy-theme-yun": "1.6.0",
     "vue": "^3.5.41",
     "vue-router": "^5.0.0"
