@@ -1,4 +1,4 @@
-import type { UserThemeConfig } from 'valaxy-theme-yun'
+import type { UserThemeConfig } from 'sasho'
 import { defineValaxyConfig } from 'valaxy'
 
 // add icons what you will need
@@ -12,7 +12,7 @@ const safelist = [
 export default defineValaxyConfig<UserThemeConfig>({
   // site config see site.config.ts
 
-  theme: 'yun',
+  theme: 'sasho',
 
   // Local read-only MCP stays off. Uncomment to enable it while running `pnpm dev`.
   // Production builds do not include the server.
