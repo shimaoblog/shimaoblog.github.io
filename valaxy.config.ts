@@ -22,7 +22,7 @@ export default defineValaxyConfig<UserThemeConfig>({
   themeConfig: {
     banner: {
       enable: true,
-      title: '我的小站',
+      title: ' ',
     },
 
     pages: [
@@ -38,8 +38,8 @@ export default defineValaxyConfig<UserThemeConfig>({
       // since: 2026,
       // Theme default links this icon to a personal sponsor page. Point it at your site.
       icon: {
-        url: 'https://example.com/',
-        title: 'My Blog',
+        url: 'https://shimaoblog.github.io',
+        title: '石猫博客',
       },
       beian: {
         enable: false,
