@@ -17,6 +17,7 @@
   },
   "dependencies": {
     "valaxy": "1.6.0",
+    "valaxy-addon-twikoo": "^0.0.4",
     "valaxy-theme-press": "^1.6.0",
     "valaxy-theme-sasho": "link:valaxy-theme-sasho/theme",
     "valaxy-theme-yun": "1.6.0",
