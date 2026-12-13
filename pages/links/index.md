@@ -335,7 +335,3 @@ title: Portal
 </div>
 </details>
 </div>
-
-<h2>关注名单</h2>
-<friend-links blog-id="611"></friend-links>
-<script src="https://www.blogsclub.org/follow/follows_v2.2.min.js"></script>
